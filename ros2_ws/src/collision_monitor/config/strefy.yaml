@@ -1,0 +1,39 @@
+/collision_monitor:
+  ros__parameters:
+    PolygonStop:
+      polygon_width : 2.0
+      polygon_length : 1.0
+      action_type : "stop"
+      polygon_topic : "polygon_stop"
+      frequency : 100.0
+
+    PolygonSlow:
+      polygon_width : 4.0
+      polygon_length : 3.0
+      action_type : "slowdown"
+      slowdown_ratio : 0.8
+      polygon_topic : "polygon_slowdown"
+      frequency : 100.0
+
+    PolygonVerySlow:
+      polygon_width : 3.0
+      polygon_length : 2.0
+      action_type : "slowdown"
+      slowdown_ratio : 0.4
+      polygon_topic : "polygon_very_slowdown"
+      frequency : 100.0
+
+    PolygonStopBack:
+      polygon_width : 2.0
+      polygon_length : -1.0
+      action_type : "stop"
+      polygon_topic : "polygon_stop_back"
+      frequency : 100.0
+
+    PolygonSlowBack:
+      polygon_width : 3.0
+      polygon_length : -2.0
+      action_type : "slowdown"
+      slowdown_ratio : 0.4
+      polygon_topic : "polygon_slowdown_back"
+      frequency : 100.0
